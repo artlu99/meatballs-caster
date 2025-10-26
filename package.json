@@ -1,0 +1,14 @@
+{
+  "name": "meatballs-caster",
+  "version": "0.0.1",
+  "description": "A TypeScript Node.js package using @farcaster packages",
+  "scripts": {
+    "cast": "bun src/cast.ts"
+  },
+  "dependencies": {
+    "@farcaster/core": "^0.16.0",
+    "axios": "^1.8.4",
+    "viem": "^2.38.4",
+    "x402-axios": "^0.3.3"
+  }
+}
